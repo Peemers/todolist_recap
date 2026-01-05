@@ -1,0 +1,14 @@
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\bin\Debug\net10.0\ToDoList_recap_struct.exe
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\bin\Debug\net10.0\ToDoList_recap_struct.deps.json
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\bin\Debug\net10.0\ToDoList_recap_struct.runtimeconfig.json
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\bin\Debug\net10.0\ToDoList_recap_struct.dll
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\bin\Debug\net10.0\ToDoList_recap_struct.pdb
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.GeneratedMSBuildEditorConfig.editorconfig
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.AssemblyInfoInputs.cache
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.AssemblyInfo.cs
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.csproj.CoreCompileInputs.cache
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.dll
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\refint\ToDoList_recap_struct.dll
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.pdb
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ToDoList_recap_struct.genruntimeconfig.cache
+S:\dev135j\C#\boisson exo recap\ToDoList_recap_struct\ToDoList_recap_struct\obj\Debug\net10.0\ref\ToDoList_recap_struct.dll
